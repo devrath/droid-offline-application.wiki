@@ -4,12 +4,12 @@
 
 | **Project is developed using the libraries** |
 | --- |
-| [```Retrofit```](https://github.com/devrath/DroidFoodApplication/blob/main/README.md#retrofit)|
-| [```Coil```](https://github.com/devrath/DroidFoodApplication/blob/main/README.md#coil)|
-| [```Hilt```](https://github.com/devrath/DroidFoodApplication/blob/main/README.md#hilt) |
-| [```Kotlin-Dsl```](https://github.com/devrath/DroidFoodApplication/blob/main/README.md#kotlin-dsl) |
-| [```Room```](https://github.com/devrath/DroidFoodApplication/blob/main/README.md#room) |
-| [```DataStore Preferences```](https://github.com/devrath/DroidFoodApplication/blob/main/README.md#datastore-preferences) |
+| [```Retrofit```](https://github.com/devrath/DroidFoodApplication/wiki/Tools-used-in-project#retrofit)|
+| [```Coil```](https://github.com/devrath/DroidFoodApplication/wiki/Tools-used-in-project/_edit#coil)|
+| [```Hilt```](https://github.com/devrath/DroidFoodApplication/wiki/Tools-used-in-project/_edit#hilt) |
+| [```Kotlin-Dsl```](https://github.com/devrath/DroidFoodApplication/wiki/Tools-used-in-project/_edit#kotlin-dsl) |
+| [```Room```](https://github.com/devrath/DroidFoodApplication/wiki/Tools-used-in-project/_edit#room) |
+| [```DataStore Preferences```](https://github.com/devrath/DroidFoodApplication/wiki/Tools-used-in-project/_edit#datastore-preferences) |
 
 
 ### ``Retrofit``
