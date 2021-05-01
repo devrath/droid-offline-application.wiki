@@ -8,7 +8,7 @@
 ---
 
 ### ``Clean architecture layered diagram``
-![Banner](images/cleanarchitecture.png)
+![Banner](https://github.com/devrath/DroidFoodApplication/blob/main/images/cleanarchitecture.png)
 
 * From the diagram, we can see that lower-level `Entities` basically define `Enterprise business rules`.
 * Next to it is use cases, We can see that arrows from `use case layer` that encompasses `Application business rules` point to `Entities`. The `Entities` cannot use anything from the `use case layer`.
