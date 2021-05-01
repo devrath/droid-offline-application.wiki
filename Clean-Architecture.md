@@ -1,9 +1,9 @@
 | **Clean Architecture** |
 | --- |
-| [Layered diagram](https://github.com/devrath/DroidFoodApplication/wiki/Clean-Architecture/_edit#clean-architecture-layered-diagram) |
-| [What is it](https://github.com/devrath/DroidFoodApplication/wiki/Clean-Architecture/_edit#what-is-clean-architecture) |
-| [Advantages](https://github.com/devrath/DroidFoodApplication/wiki/Clean-Architecture/_edit#advantages-of-clean-architecture) |
-| [Components](https://github.com/devrath/DroidFoodApplication/wiki/Clean-Architecture/_edit#components-of-clean-architecture) |
+| [```Layered diagram```](https://github.com/devrath/DroidFoodApplication/wiki/Clean-Architecture/_edit#clean-architecture-layered-diagram) |
+| [```What is it```](https://github.com/devrath/DroidFoodApplication/wiki/Clean-Architecture/_edit#what-is-clean-architecture) |
+| [```Advantages```](https://github.com/devrath/DroidFoodApplication/wiki/Clean-Architecture/_edit#advantages-of-clean-architecture) |
+| [```Components```](https://github.com/devrath/DroidFoodApplication/wiki/Clean-Architecture/_edit#components-of-clean-architecture) |
 
 ---
 
