@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="400" height="400" src="https://github.com/devrath/devrath/blob/master/android-tool.jpeg">
+  <img width="400" height="400" src="https://github.com/devrath/devrath/blob/master/images/android-tool.jpeg">
 </p>
 
 | **Project is developed using the libraries** |
