@@ -1,10 +1,10 @@
 | **SOLID principles** |
 | --- |
-| **S**ingle responsibility principle |
-| **O**pen closed principle |
-| **L**iskov substitution principle |
-| **I**nterface segregation principle |
-| **D**ependency inversion principle |
+| [```Single responsibility principle```](https://github.com/devrath/DroidFoodApplication/wiki/SOLID-principles#single-responsibility-principle) |
+| [```Open closed principle```](https://github.com/devrath/DroidFoodApplication/wiki/SOLID-principles#open-closed-principle) |
+| [```Liskov substitution principle```](https://github.com/devrath/DroidFoodApplication/wiki/SOLID-principles#liskov-substitution-principle) |
+| [```Interface segregation principle```](https://github.com/devrath/DroidFoodApplication/wiki/SOLID-principles#interface-segregation-principle) |
+| [```Dependency inversion principle```](https://github.com/devrath/DroidFoodApplication/wiki/SOLID-principles#dependency-inversion-principle) |
 
 
 ## ``Single responsibility principle``
