@@ -1,4 +1,4 @@
-![Banner](https://github.com/devrath/DroidFoodApplication/blob/main/images/solid_principles.png)
+![Banner](https://github.com/devrath/DroidFoodApplication/blob/main/images/solid_principle.png)
 
 
 
