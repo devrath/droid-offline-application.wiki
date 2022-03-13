@@ -1,1 +1,1 @@
-v
+<p align="center"><a><img align="center" src="https://github.com/devrath/droid-offline-application/blob/main/images/mvvm_architecture.png" width="600" height="500" alt="Description" title="Mvvm architecture diagram"></a></p> 
