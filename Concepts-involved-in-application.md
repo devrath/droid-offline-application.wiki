@@ -5,8 +5,25 @@
 * A memory leak happens when the `fragment` is destroyed and the reference is kept in the `view model`
 
 ## Usage of the channel in the view-model to show a one-time message 
+```kotlin
+private val _eventChannel = Channel<Event>()
+val events = _eventChannel.receiveAsFlow()
+```
 * We use a methodology where we keep a channel in the `view model` we make it private and such a way that user won't be able to add values to the channel
 * By converting the channel to flow and making it public user can observe the value in the fragment and not add values in the fragment. 
 
-## Using `stateIn`
-* 
+## Using `stateIn` with `flatMapLatest`
+```kotlin
+private val refreshTriggerChannel = Channel<Refresh>()
+private val refreshTrigger = refreshTriggerChannel.receiveAsFlow()
+
+val breakingNews = refreshTrigger.flatMapLatest { refresh ->
+   // Get data from repository
+}.stateIn(viewModelScope, SharingStarted.Lazily,null)
+```
+* `stateIn` converts `cold flow` into a `hot flow` ---> its like a water gyezer (Haha)
+* We used stateIn with `flatMapLatest` in the `view model` because using the stateIn we can ensure that the latest value is returned to the fragment when the device rotates, Here we do not execute entire block again.
+* We gave `SharingStarted.Lazily` for the `stateIn` because we make it in such a way that the flow becomes active when invoked.
+* Now `breakingNews` is a reactive data source that we observe in the view layer 
+
+  
