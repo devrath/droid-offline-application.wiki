@@ -26,4 +26,7 @@ val breakingNews = refreshTrigger.flatMapLatest { refresh ->
 * We gave `SharingStarted.Lazily` for the `stateIn` because we make it in such a way that the flow becomes active when invoked.
 * Now `breakingNews` is a reactive data source that we observe in the view layer 
 
-  
+## How the repository facilitates the data management between the `api` and the `local db`
+* `View-Model` requests the data from the repository, Now it is the responsibility of the repository to get the data from any sources needed and return to the ViewModel then fragment updates it in its view. 
+* So a repository returns a flow.
+* We shall use a helper mechanism called `network bound resource` and facilitate this based on the logic we define.
